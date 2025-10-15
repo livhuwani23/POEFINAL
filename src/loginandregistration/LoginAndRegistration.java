@@ -13,8 +13,7 @@ import java.util.regex.Matcher;
 
 /**
  * Main application class for Login and Registration
- * AI Tool Used: ChatGPT for regex pattern assistance
- * Reference: OpenAI. (2023). ChatGPT (Version 3.5) [Large language model]. https://chat.openai.com
+ * 
  */
 public class LoginAndRegistration extends JFrame {
     private JPanel loginPanel, registerPanel;
