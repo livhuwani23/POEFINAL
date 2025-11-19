@@ -1,0 +1,29 @@
+USERS_START
+USERS_END
+MESSAGES_START
+2025-11-14T21:18:55.164670100|testUser|friendUser|Hello World|true|true|true
+2025-11-14T21:18:55.164670100|u1|u2|Msg1|true|true|true
+2025-11-14T21:18:55.164670100|u2|u1|Msg2|true|true|true
+2025-11-14T21:18:55.164670100|u1|u3|Msg3|true|true|true
+2025-11-14T21:18:55.164670100|alice|bob|Report Test 1|true|true|true
+2025-11-14T21:18:55.164670100|bob|alice|Report Test 2|true|true|true
+2025-11-14T21:18:55.164670100|u1|u2|Msg1|true|true|true
+2025-11-14T21:18:55.164670100|u2|u1|Msg2|true|true|true
+2025-11-14T21:18:55.164670100|u1|u3|Msg3|true|true|true
+2025-11-14T21:18:55.164670100|alice|bob|Report Test 1|true|true|true
+2025-11-14T21:18:55.164670100|bob|alice|Report Test 2|true|true|true
+2025-11-14T21:18:55.164670100|u1|u2|Msg1|true|true|true
+2025-11-14T21:18:55.164670100|u2|u1|Msg2|true|true|true
+2025-11-14T21:18:55.164670100|u1|u3|Msg3|true|true|true
+2025-11-14T21:18:55.165666|alice|bob|Report Test 1|true|true|true
+2025-11-14T21:18:55.165666|bob|alice|Report Test 2|true|true|true
+2025-11-14T21:18:55.165666|multi1|multi2|Message One|true|true|true
+2025-11-14T21:18:55.165666|multi2|multi3|Message Two|true|true|true
+2025-11-14T21:18:55.165666|multi3|multi1|Message Three|true|true|true
+2025-11-14T21:18:55.165666|userX|userY|Storage Test|true|true|true
+2025-11-14T21:18:55.165666|liv_1|fifi|hey|true|true|true
+2025-11-14T21:18:55.165666|multi1|multi2|Message One|true|true|false
+2025-11-14T21:18:55.165666|multi2|multi3|Message Two|true|true|false
+2025-11-14T21:18:55.165666|multi3|multi1|Message Three|true|true|false
+2025-11-14T21:18:55.166670|userX|userY|Storage Test|true|false|false
+MESSAGES_END
